@@ -1,6 +1,5 @@
 package vn.rikkei.cinemabox.booking;
 
-import lombok.*;
 import vn.rikkei.cinemabox.customer.Customer;
 
 import java.time.LocalDateTime;
